@@ -2,7 +2,7 @@
 
 ## Status
 
-approved
+Status: approved
 
 ## Intent
 
